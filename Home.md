@@ -20,15 +20,15 @@
 
 ## Integrantes del Equipo
 
-- Calisaya Fernando Daniel
-- Ruiz Paola Del Valle
-- Hidalgo Gabriel
-- Morales Gastón
-- Morales Castro Danisa
-- Peña Matías Nicolas
-- Pereyra Facundo Ezequiel
-- Vizcaino Lucas Ezequiel
-- Vizcaino Gisela Carina
+- [Calisaya Fernando Daniel](https://avatars.githubusercontent.com/u/76882655?s=64&v=4)
+- [Ruiz Paola Del Valle](https://github.com/pao2134)
+- [Hidalgo Gabriel](https://github.com/HidoGG) 
+- [Morales Gastón](https://avatars.githubusercontent.com/u/100379618?s=64&v=4)
+- [Morales Castro Danisa](https://github.com/danisa-morales) 
+- [Peña Matías Nicolas](https://avatars.githubusercontent.com/u/112669826?s=64&v=4)
+- [Pereyra Facundo Ezequiel](https://avatars.githubusercontent.com/u/103546425?s=64&v=4) 
+- [Vizcaino Lucas Ezequiel](https://avatars.githubusercontent.com/u/112833803?s=64&v=4)
+- [Vizcaino Gisela Carina](https://avatars.githubusercontent.com/u/111472242?s=64&v=4)
 
 ## Metodología de Trabajo
 
