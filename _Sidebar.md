@@ -19,7 +19,7 @@
   * [Clase Película](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Cat%C3%A1logo-de-Pel%C3%ADculas#clase-pel%C3%ADcula)
   * [Clase CatalogoPeliculas](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Cat%C3%A1logo-de-Pel%C3%ADculas#clase-catalogopeliculas)
   * [Diagrama UML](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Cat%C3%A1logo-de-Pel%C3%ADculas#diagrama-uml)
-  * [Instrucciones de uso](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Cat%C3%A1logo-de-Pel%C3%ADculas/_edit#instrucciones-de-uso)
+  * [Instrucciones de uso](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Cat%C3%A1logo-de-Pel%C3%ADculas#instrucciones-de-uso)
 * [Objetos](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos)
   * [Descripción del proyecto](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos#descripci%C3%B3n-del-proyecto)
   * [Código del proyecto](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos#c%C3%B3digo-del-proyecto)
