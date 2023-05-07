@@ -79,3 +79,47 @@ A continuación, se muestra el diagrama UML del proyecto:
 ![](https://i.ibb.co/RQPBwvK/UMLcatalogo-Pelicula.png)
 
 El diagrama muestra la estructura de clases y relaciones del proyecto.
+
+## Instrucciones de Uso
+
+Estas son las instrucciones para utilizar el proyecto "Catálogo de Películas":
+
+1. Descarga el proyecto desde el repositorio de GitHub.
+
+2. Asegúrate de tener instalado Python en tu sistema.
+
+3. Abre una terminal o línea de comandos y navega hasta el directorio del proyecto.
+
+4. Ejecuta el siguiente comando para instalar las dependencias requeridas:
+
+   ```
+   pip install -r requirements.txt
+   ```
+
+5. Una vez instaladas las dependencias, puedes comenzar a utilizar el proyecto.
+
+6. Para agregar una película al catálogo, ejecuta el siguiente comando en la terminal:
+
+   ```
+   python main.py agregar <nombre de la película>
+   ```
+
+   Reemplaza `<nombre de la película>` por el nombre de la película que deseas agregar.
+
+7. Para listar todas las películas en el catálogo, ejecuta el siguiente comando:
+
+   ```
+   python main.py listar
+   ```
+
+   Esto mostrará en pantalla el nombre de todas las películas del catálogo.
+
+8. Si deseas eliminar todo el catálogo de películas, utiliza el siguiente comando:
+
+   ```
+   python main.py eliminar
+   ```
+
+   Ten en cuenta que esta acción eliminará permanentemente todas las películas del catálogo.
+
+Estas son las instrucciones básicas para utilizar el proyecto "Catálogo de Películas". 
