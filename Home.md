@@ -11,6 +11,7 @@
 - [Catálogo de Películas](proyectos/catalogo-peliculas.md)
 - [Objetos](proyectos/objetos.md)
 - [Sobreescritura](proyectos/sobreescritura.md)
+- [Registros con PostgreSQL y Python](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python)
 
 ## Lenguajes de Programación
 
