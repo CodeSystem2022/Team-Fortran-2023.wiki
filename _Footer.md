@@ -144,5 +144,68 @@ finally:
 
 
 ```
+# # Ejercicio 5.6 Actualizar o modificar un registro
+En este ejercicio, aprenderás cómo actualizar un registro existente en la base de datos utilizando la biblioteca psycopg2:
+```
+import psycopg2  # Esto es para poder conectarnos a Postgre
 
+conexion = psycopg2.connect(user='postgres', password='us00', host='127.0.0.1', port='5432', database='test_bd')
+try:
+    with conexion:
+        with conexion.cursor() as cursor:
+            sentencia = 'UPDATE persona SET nombre=%s, apellido=%s, email=%s WHERE id_persona=%s'  # Placeholder
+            valores = ('Juan Carlos', 'Roldan', 'rcarlos@mail.com', 1)  # Es una tupla
+            cursor.execute(sentencia, valores) # De esta manera ejecutamos la sentencia
+            registros_actualizados = cursor.rowcount # Recuperamos todos los registros que serán una lista
+            print(f'Los registros actualizados son: {registros_actualizados}')
+            
+except Exception as e:
+    print(f'Ocurrió un error: {e}')
+finally:
+    conexion.close()
 
+```
+# # Ejercicio 5.7: Actualizar o modificar varios registros
+Este ejercicio muestra cómo actualizar varios registros en la base de datos utilizando la función executemany de psycopg2:
+```
+import psycopg2  # Esto es para poder conectarnos a Postgre
+
+conexion = psycopg2.connect(user='postgres', password='us00', host='127.0.0.1', port='5432', database='test_bd')
+try:
+    with conexion:
+        with conexion.cursor() as cursor:
+            sentencia = 'UPDATE persona SET nombre=%s, apellido=%s, email=%s WHERE id_persona=%s'  # Placeholder
+            valores = (
+                ('Juan', 'Perez', 'jperez@mail.com', 4),
+                ('Romina','Ayala','alarar@gmail.com',5)
+            ) # Es una tupla de tuplas
+            cursor.executemany(sentencia, valores)  # De esta manera ejecutamos la sentencia
+            registros_actualizados = cursor.rowcount  # Recuperamos todos los registros que serán una lista
+            print(f'Los registros actualizados son: {registros_actualizados}')
+
+except Exception as e:
+    print(f'Ocurrió un error: {e}')
+finally:
+    conexion.close()
+```
+# # Ejercicio 5.8 Eliminar un registro
+```
+import psycopg2  # Esto es para poder conectarnos a Postgre
+
+conexion = psycopg2.connect(user='postgres', password='us00', host='127.0.0.1', port='5432', database='test_bd')
+try:
+    with conexion:
+        with conexion.cursor() as cursor:
+            sentencia = 'DELETE FROM persona WHERE id_persona=%s'
+            entrada = input('Digite el numero de registros a eliminar: ')
+            valores = (entrada,) # Es una tupla de valores
+            cursor.execute(sentencia, valores)  # De esta manera ejecutamos la sentencia
+            registros_eliminados = cursor.rowcount
+            print(f'Los registros eliminados son: {registros_eliminados}')
+
+except Exception as e:
+    print(f'Ocurrió un error: {e}')
+finally:
+    conexion.close()
+
+```
