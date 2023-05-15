@@ -9,7 +9,7 @@ Descripción
 Este proyecto tiene como objetivo mostrar ejemplos de código utilizando Python y la biblioteca psycopg2 para interactuar con una base de datos PostgreSQL. A continuación, se presentan diferentes ejercicios que cubren consultas, inserciones, actualizaciones y eliminaciones de registros en la base de datos.
 
 Ejercicios
-Ejercicio 5.1: Uso de with y psycopg2
+## Ejercicio 5.1: Uso de with y psycopg2
 Este ejercicio muestra cómo utilizar la sentencia "with" junto con la biblioteca psycopg2 para conectarse a una base de datos PostgreSQL y ejecutar consultas:
 
 import psycopg2
@@ -29,7 +29,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-Ejercicio 5.2: Función fetchone en psycopg2
+## Ejercicio 5.2: Función fetchone en psycopg2
 En este ejercicio, aprenderás cómo utilizar la función fetchone de psycopg2 para recuperar un solo registro de la base de datos:
 import psycopg2
 
@@ -47,7 +47,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-Ejercicio 5.3: Función fetchall en psycopg2 Parte 1
+## Ejercicio 5.3: Función fetchall en psycopg2 Parte 1
 Este ejercicio muestra cómo utilizar la función fetchall de psycopg2 para recuperar varios registros de la base de datos:
 
 import psycopg2
@@ -67,7 +67,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-Ejercicio 5.3: Función fetchall en psycopg2 Parte 2
+## Ejercicio 5.3: Función fetchall en psycopg2 Parte 2
 Este ejercicio muestra cómo utilizar la función fetchall de psycopg2 para recuperar varios registros de la base de datos:
 
 import psycopg2
@@ -90,8 +90,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-
-### Ejercicio 5.4: Insertar un registro con psycopg2
+## Ejercicio 5.4: Insertar un registro con psycopg2
 
 En este ejercicio, aprenderás cómo insertar un nuevo registro en la base de datos utilizando la biblioteca psycopg2.
 
@@ -115,7 +114,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-##Ejercicio 5.5: Insertar varios registros
+## Ejercicio 5.5: Insertar varios registros
 Este ejercicio muestra cómo insertar múltiples registros en la base de datos utilizando la función executemany de psycopg2:
 
 import psycopg2
@@ -138,7 +137,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-##Ejercicio 5.6: Actualizar o modificar un registro
+## Ejercicio 5.6: Actualizar o modificar un registro
 En este ejercicio, aprenderás cómo actualizar un registro existente en la base de datos utilizando la biblioteca psycopg2:
 import psycopg2:
 
@@ -158,7 +157,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-##Ejercicio 5.7: Actualizar o modificar varios registros
+## Ejercicio 5.7: Actualizar o modificar varios registros
 Este ejercicio muestra cómo actualizar varios registros en la base de datos utilizando la función executemany de psycopg2:
 
 import psycopg2  # Esto es para poder conectarnos a Postgre
@@ -181,7 +180,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-### Ejercicio 5.8: Eliminar un registro
+## Ejercicio 5.8: Eliminar un registro
 
 En este ejercicio, aprenderás cómo eliminar un registro de la base de datos utilizando la biblioteca psycopg2.
 
@@ -202,7 +201,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-##Ejercicio 5.9: Eliminar varios registros
+## Ejercicio 5.9: Eliminar varios registros
 Este ejercicio muestra cómo eliminar varios registros de la base de datos utilizando la función executemany de psycopg2:
 import psycopg2
 
