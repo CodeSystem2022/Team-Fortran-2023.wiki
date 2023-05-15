@@ -53,7 +53,7 @@ import psycopg2`
 
 ## Ejercicio 5.3: Función fetchall en psycopg2 Parte 1
 `Este ejercicio muestra cómo utilizar la función fetchall de psycopg2 para recuperar varios registros de la base de datos:`
-
+```
 `import psycopg2`
 
 `conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')`
@@ -70,12 +70,28 @@ import psycopg2`
     `print(f'Ocurrió un error: {e}')`
 `finally:`
     `conexion.close()`
+```
 
 ## Ejercicio 5.3: Función fetchall en psycopg2 Parte 2
 Este ejercicio muestra cómo utilizar la función fetchall de psycopg2 para recuperar varios registros de la base de datos:
+```
+import psycopg2
 
 
 
+conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')
+try:
+    with conexion:
+        with conexion.cursor() as cursor:
+              sentencia = 'SELECT * FROM persona WHERE id_persona IN %s ' #place holder
+              entrada = input('Digite los_persona a buscar (separados por coma):')
+              llaves_primarias = (tuple(entrada.split(',')),)
+
+              cursor.execute(sentencia,(llaves_primarias,)) # se ejecuta la sentencia
+              registros = cursor.fetchall() # recupera todos los registros
+              print(registros)
+except Exception as e:
+```
 ## Ejercicio 5.4: Insertar un registro con psycopg2
 
 En este ejercicio, aprenderás cómo insertar un nuevo registro en la base de datos utilizando la biblioteca psycopg2.
@@ -99,7 +115,7 @@ except Exception as e:
     print(f'Ocurrió un error: {e}')
 finally:
     conexion.close()
-
+```
 
 
 
