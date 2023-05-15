@@ -28,9 +28,10 @@ import psycopg2`
 `except Exception as e:`
     `print(f'Ocurrió un error: {e}')`
 `finally:`
-    `conexion.close()```
+    `conexion.close()
 
 
+´´´
 
 
 ## Ejercicio 5.2: Función fetchone en psycopg2
