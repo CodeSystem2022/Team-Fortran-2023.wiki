@@ -209,3 +209,24 @@ finally:
     conexion.close()
 
 ```
+# # Ejercicio 5.9: Eliminar varios registros
+Este ejercicio muestra cómo eliminar varios registros de la base de datos utilizando la función executemany de psycopg2:
+
+```
+import psycopg2
+
+conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')
+try:
+    with conexion:
+        with conexion.cursor() as cursor:
+            sentencia = 'DELETE FROM persona WHERE id_persona = %s'
+            registros = [(1,), (2,), (3,)]
+            cursor.executemany(sentencia, registros)
+            conexion.commit()
+            print('Registros eliminados correctamente.')
+except Exception as e:
+    print(f'Ocurrió un error: {e}')
+finally:
+    conexion.close()
+
+```
