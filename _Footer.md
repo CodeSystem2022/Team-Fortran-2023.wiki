@@ -118,5 +118,6 @@ except Exception as e:
 finally:
     conexion.close()
 
-
+Ejercicio 5.5: Insertar varios registros
+Este ejercicio muestra cómo insertar múltiples registros en la base de datos utilizando la función executemany de psycopg2.
 
