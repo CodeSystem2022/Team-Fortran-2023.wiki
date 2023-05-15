@@ -79,7 +79,8 @@ Este ejercicio muestra cómo utilizar la función fetchall de psycopg2 para recu
 
 En este ejercicio, aprenderás cómo insertar un nuevo registro en la base de datos utilizando la biblioteca psycopg2.
 
-```import psycopg2
+```
+import psycopg2
 
 conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')
 try:
