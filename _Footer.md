@@ -12,22 +12,22 @@ Este proyecto tiene como objetivo mostrar ejemplos de código utilizando Python 
 ## Ejercicio 5.1: Uso de with y psycopg2
 Ejercicio 5.1: Uso de with y psycopg2
 Este ejercicio muestra cómo utilizar la sentencia "with" junto con la biblioteca psycopg2 para conectarse a una base de datos PostgreSQL y ejecutar consultas.
-import psycopg2
 
-conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')
-try:
-    with conexion:
-        with conexion.cursor() as cursor:
-            sentencia = 'SELECT * FROM persona WHERE id_persona = %s' # Placeholder
-            id_persona = input('Digite un número para el id persona: ')
-            cursor.execute(sentencia,(id_persona,))
-            registros = cursor.fetchone()
-            print(registros)
-except Exception as e:
-    print(f'Ocurrió un error: {e}')
-finally:
-    conexion.close()
+`import psycopg2`
 
+`conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')`
+`try:`
+    `with conexion:`
+        `with conexion.cursor() as cursor:`
+            `sentencia = 'SELECT * FROM persona WHERE id_persona = %s' # Placeholder`
+            `id_persona = input('Digite un número para el id persona: ')`
+            `cursor.execute(sentencia,(id_persona,))`
+            `registros = cursor.fetchone()`
+            `print(registros)`
+`except Exception as e:`
+    `print(f'Ocurrió un error: {e}')`
+`finally:`
+    `conexion.close()`
 
 
 
