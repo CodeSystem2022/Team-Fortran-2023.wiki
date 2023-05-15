@@ -10,7 +10,11 @@ Este proyecto tiene como objetivo mostrar ejemplos de código utilizando Python 
 
 #  Ejercicios
 ## Ejercicio 5.1: Uso de with y psycopg2
-Este ejercicio muestra cómo utilizar la sentencia "with" junto con la biblioteca psycopg2 para conectarse a una base de datos PostgreSQL y ejecutar consultas:
+Ejercicio 5.1: Uso de with y psycopg2
+Este ejercicio muestra cómo utilizar la sentencia "with" junto con la biblioteca psycopg2 para conectarse a una base de datos PostgreSQL y ejecutar consultas.
+
+python
+Copy code
 import psycopg2
 
 conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')
@@ -26,6 +30,7 @@ except Exception as e:
     print(f'Ocurrió un error: {e}')
 finally:
     conexion.close()
+
 
 
 ## Ejercicio 5.2: Función fetchone en psycopg2
