@@ -33,7 +33,8 @@ import psycopg2`
 
 ## Ejercicio 5.2: Función fetchone en psycopg2
 En este ejercicio, aprenderás cómo utilizar la función fetchone de psycopg2 para recuperar un solo registro de la base de datos:
-`import psycopg2`
+```
+import psycopg2`
 
 `conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')`
 `try:`
@@ -48,6 +49,7 @@ En este ejercicio, aprenderás cómo utilizar la función fetchone de psycopg2 p
     `print(f'Ocurrió un error: {e}')`
 `finally:`
     `conexion.close()`
+```
 
 ## Ejercicio 5.3: Función fetchall en psycopg2 Parte 1
 `Este ejercicio muestra cómo utilizar la función fetchall de psycopg2 para recuperar varios registros de la base de datos:`
