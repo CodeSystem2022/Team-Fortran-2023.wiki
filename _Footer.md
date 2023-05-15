@@ -112,8 +112,7 @@ except Exception as e:
     print(f'Ocurrió un error: {e}')
 finally:
     conexion.close()
-
-# Ejercicio 5.5: Insertar varios registros
+# Ejercicio 5.5  Insertar varios registros
 Este ejercicio muestra cómo insertar múltiples registros en la base de datos utilizando la función executemany de psycopg2:
 
 import psycopg2
