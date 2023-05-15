@@ -11,7 +11,6 @@ Este proyecto tiene como objetivo mostrar ejemplos de código utilizando Python 
 Ejercicios
 ## Ejercicio 5.1: Uso de with y psycopg2
 Este ejercicio muestra cómo utilizar la sentencia "with" junto con la biblioteca psycopg2 para conectarse a una base de datos PostgreSQL y ejecutar consultas:
-
 import psycopg2
 
 
