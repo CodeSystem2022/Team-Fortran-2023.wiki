@@ -115,7 +115,7 @@ except Exception as e:
 finally:
     conexion.close()
 
-Ejercicio 5.5: Insertar varios registros
+##Ejercicio 5.5: Insertar varios registros
 Este ejercicio muestra cómo insertar múltiples registros en la base de datos utilizando la función executemany de psycopg2:
 
 import psycopg2
@@ -140,7 +140,7 @@ finally:
 
 ##Ejercicio 5.6: Actualizar o modificar un registro
 En este ejercicio, aprenderás cómo actualizar un registro existente en la base de datos utilizando la biblioteca psycopg2:
-import psycopg2
+import psycopg2:
 
 conexion = psycopg2.connect(user='postgres',password='Admin',host='127.0.0.1',port='5432',database='Test_bd')
 try:
