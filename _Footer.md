@@ -31,9 +31,6 @@ import psycopg2`
     `conexion.close()
 
 
-´´´
-
-
 ## Ejercicio 5.2: Función fetchone en psycopg2
 En este ejercicio, aprenderás cómo utilizar la función fetchone de psycopg2 para recuperar un solo registro de la base de datos:
 `import psycopg2`
