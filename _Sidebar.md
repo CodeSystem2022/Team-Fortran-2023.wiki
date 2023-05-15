@@ -26,6 +26,5 @@
   * [Funcionalidades del proyecto](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos#funcionalidades-del-proyecto)
   * [Instrucciones de uso](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos#instrucciones-de-uso)
 * [Sobreescritura](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Sobreescritura)
-* [Registros con PostgreSQL y Python](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python)
 * [Objetos parte 2](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2)
-
+*[Registros con PostgreSQL y Python](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python)
