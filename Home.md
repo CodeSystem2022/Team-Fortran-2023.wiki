@@ -6,11 +6,11 @@
 
 ## Proyectos
 
-- [Mundo PC](proyectos/mundo-pc.md)
-- [Manejo de Archivos](proyectos/manejo-archivos.md)
-- [Catálogo de Películas](proyectos/catalogo-peliculas.md)
-- [Objetos](proyectos/objetos.md)
-- [Sobreescritura](proyectos/sobreescritura.md)
+- [Mundo PC](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Mundo-PC)
+- [Manejo de Archivos](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Manejo-de-Archivos)
+- [Catálogo de Películas](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Cat%C3%A1logo-de-Pel%C3%ADculas)
+- [Objetos](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos)
+- [Sobreescritura](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Sobreescritura)
 - [Registros con PostgreSQL y Python](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python)
 - [Objetos parte 2](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2)
 
