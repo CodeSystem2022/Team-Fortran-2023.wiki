@@ -1,6 +1,3 @@
-
-
-# Proyecto: Registro con PostgreSQL y Python
 #  Descripción
 Este proyecto tiene como objetivo mostrar ejemplos de código utilizando Python y la biblioteca psycopg2 para interactuar con una base de datos PostgreSQL. A continuación, se presentan diferentes ejercicios que cubren consultas, inserciones, actualizaciones y eliminaciones de registros en la base de datos.
 
