@@ -22,15 +22,15 @@
 
 ## Integrantes del Equipo
 
-- [Calisaya Fernando Daniel](https://avatars.githubusercontent.com/u/76882655?s=64&v=4)
+- [Calisaya Fernando Daniel](https://github.com/califerdan)
 - [Ruiz Paola Del Valle](https://github.com/pao2134)
 - [Hidalgo Gabriel](https://github.com/HidoGG) 
-- [Morales Gastón](https://avatars.githubusercontent.com/u/100379618?s=64&v=4)
+- [Morales Gastón](https://github.com/Morales1227)
 - [Morales Castro Danisa](https://github.com/danisa-morales) 
-- [Peña Matías Nicolas](https://avatars.githubusercontent.com/u/112669826?s=64&v=4)
-- [Pereyra Facundo Ezequiel](https://avatars.githubusercontent.com/u/103546425?s=64&v=4) 
-- [Vizcaino Lucas Ezequiel](https://avatars.githubusercontent.com/u/112833803?s=64&v=4)
-- [Vizcaino Gisela Carina](https://avatars.githubusercontent.com/u/111472242?s=64&v=4)
+- [Peña Matías Nicolas](hhttps://github.com/MatiasNicolas2013)
+- [Pereyra Facundo Ezequiel](https://github.com/facundoPereyra07) 
+- [Vizcaino Lucas Ezequiel](https://github.com/LucasVizcaino)
+- [Vizcaino Gisela Carina](https://github.com/Gise07)
 
 ## Metodología de Trabajo
 
