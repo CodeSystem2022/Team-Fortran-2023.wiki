@@ -30,6 +30,5 @@
   * [Proyecto:Registro con PostreSQL y Python](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python#proyecto-registro-con-postgresql-y-python)
   * [Descripcion](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python#descripci%C3%B3n)
   * [Ejercicios](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python#ejercicios)
-  
 * [Objetos parte 2](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2)
 * [Footer---Team-Fortran](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Footer---Team-Fortran)
