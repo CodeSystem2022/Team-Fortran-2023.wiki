@@ -34,7 +34,7 @@
 
 ## Metodología de Trabajo
 
-En nuestro equipo utilizamos una metodología híbrida que combina SCRUM y KANBAN para gestionar nuestros proyectos. La metodología SCRUM nos permite realizar entregas iterativas en ciclos cortos llamados "sprints", mientras que KANBAN nos ayuda a visualizar y gestionar el flujo de trabajo utilizando tableros visuales. Esta combinación nos permite trabajar de manera eficiente y mantener una alta colaboración y transparencia en nuestro equipo. [Saver más.](https://github.com/CodeSystem2022/Team-Fortran-2023#raised_hands-metodolog%C3%ADa-de-trabajo)
+En nuestro equipo utilizamos una metodología híbrida que combina SCRUM y KANBAN para gestionar nuestros proyectos. La metodología SCRUM nos permite realizar entregas iterativas en ciclos cortos llamados "sprints", mientras que KANBAN nos ayuda a visualizar y gestionar el flujo de trabajo utilizando tableros visuales. Esta combinación nos permite trabajar de manera eficiente y mantener una alta colaboración y transparencia en nuestro equipo. [Saber más.](https://github.com/CodeSystem2022/Team-Fortran-2023#raised_hands-metodolog%C3%ADa-de-trabajo)
 
 ¡Explora la wiki para obtener más detalles sobre nuestros proyectos y la documentación relacionada!
 
