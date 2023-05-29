@@ -35,5 +35,10 @@
   * [Descripcion](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python#descripci%C3%B3n)
   * [Ejercicios](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python#ejercicios)
 * [Objetos parte 2](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2)
+  * [Descripción del proyecto](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#descripción-del-proyecto)
+  * [Método Get](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#metodo-get)
+  * [Método Set](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#metodo-set)
+  * [Constructor](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#constructor)
+  * [Call](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#uso-del-call)
+  * [Apply](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#uso-del-apply)
 * [Clases](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Clases)
-
