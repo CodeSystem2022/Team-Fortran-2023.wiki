@@ -22,7 +22,7 @@ let persona = {
 }
 ```
 
-## Metodo GET:
+### Metodo GET:
 Podemos acceder al valor de la propiedad *idioma* a traves del medoto get lang.
 
 ```javascript
@@ -31,7 +31,7 @@ get lang(){
 }
 ```
 
-## Metodo SET:
+### Metodo SET:
 Podemos sobreescribir el valor de la propiedad *idioma* a traves del metodo set lang.
 
 ```javascript
@@ -40,7 +40,7 @@ set lang(lang){
 }
 ```
 
-## Constructor:
+### Constructor:
 
 Es una función especial que se trabajará con objetos en JavaScript. Para llamar una función constructor se utilizará la palabra reservada *new* lo que reservará espacio en memoria del objeto que se creará. Se recomienda que el nombre de la función empiece co mayúscula.
 
@@ -54,7 +54,7 @@ function Persona3(nombre, apellido, email){
 let padre = new Persona3('Leo', 'Lopez', 'lopez@gmail.com');
 ```
 
-## Agregar metodos al constructor del objeto
+### Agregar metodos al constructor del objeto
 
 Dentro del constructor se agrega una función.
 ```javascript
@@ -63,7 +63,7 @@ this.nombreCompleto = function(){
 }
 ```
 
-## Distintas formas de crear un objeto.
+### Distintas formas de crear un objeto.
 
 ```javascript
 let miObjeto = new Object(); 
@@ -85,7 +85,7 @@ let miFuncion1 = new function () { };
 let miFuncion2 = function () { }; 
 ```
 
-## Uso del prototype
+### Uso del prototype
 
 A través de él se ingresa una propiedad para todos los objetos que formen parte de la función.
 
@@ -93,7 +93,7 @@ A través de él se ingresa una propiedad para todos los objetos que formen part
 Persona3.prototype.telefono = '987654321'
 ```
 
-## Uso del call
+### Uso del call
 
 Esta función permite llamar un método que está definido en un objeto desde otro objeto.
 
@@ -115,7 +115,7 @@ console.log(persona4.nombreCompleto2('Lic.',123456789));
 console.log(persona4.nombreCompleto2.call(persona5, 'Ing.', 987654321));
 ```
 
-## Uso del apply
+### Uso del apply
 Este método nos permite llamar a un método que no se encuentra definido en cierto objeto. La única diferencia entre call y Apply es que a call se le pasan directamente los argumentos y Apply va necesitar que tengamos a disposición un arreglo en el que estarán ingresados como elementos de ese arreglo los argumentos necesarios para el método que los está requiriendo.
 
 ```javascript
