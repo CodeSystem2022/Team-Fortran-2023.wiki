@@ -42,3 +42,4 @@
   * [Call](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#uso-del-call)
   * [Apply](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2#uso-del-apply)
 * [Clases](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Clases)
+* [Capa de Datos: Logging y Postgresql Parte 2](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Capa-de-Datos:-Logging-y-Postgresql-Parte-2)
