@@ -14,6 +14,7 @@
 - [Registros con PostgreSQL y Python](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Registros-con-Postgresql-y-Python)
 - [Objetos parte 2](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Objetos-parte-2)
 - [Clases](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Clases)
+- [Excepciones en Java](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Excepciones-en-Java)
 
 ## Lenguajes de Programación
 
