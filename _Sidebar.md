@@ -44,3 +44,7 @@
 * [Clases](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Clases)
 * [Capa de Datos: Logging y Postgresql Parte 2](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Capa-de-Datos:-Logging-y-Postgresql-Parte-2)
 * [Excepciones en Java](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Excepciones-en-Java)
+  * [Descripción](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Excepciones-en-Java#descripci%C3%B3n)
+  * [Paquete excepciones](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Excepciones-en-Java#paquete-excepciones)
+  * [Paquete aritmetica](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Excepciones-en-Java#paquete-aritmetica)
+  * [Clase principal TestExcepciones](https://github.com/CodeSystem2022/Team-Fortran-2023/wiki/Excepciones-en-Java#clase-principal-testexcepciones)
